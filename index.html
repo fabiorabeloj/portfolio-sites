@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sites, vídeo e automação · Fabio Rabelo</title>
-  <meta name="description" content="Sites para negócios fictícios, vídeo Chapa Quente e automação local de pedidos CSV. Demonstrações com código e limites verificáveis.">
+  <title>Fabio Rabelo · Sites para negócio local e painéis Power BI</title>
+  <meta name="description" content="Fabio Rabelo: sites para negócio local e painéis em Power BI. Confira demonstrações de sites, mapas de rotas e relatórios de vendas.">
   <style>
     :root { --tinta: #1d2125; --suave: #5b636b; --fundo: #f6f5f2; --cartao: #ffffff; --borda: #e2e0da; --destaque: #0e5a43; }
     * { box-sizing: border-box; }
@@ -13,6 +13,11 @@
     header { padding-top: 56px; padding-bottom: 8px; }
     h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; }
     .lead { color: var(--suave); font-size: 1.1rem; max-width: 640px; margin: 0; }
+    .especialidades { color: var(--destaque); font-weight: 650; font-size: 1.1rem; margin: 0 0 16px; }
+    .atalhos { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .botao { display: inline-block; padding: 11px 18px; border: 1px solid var(--destaque); border-radius: 8px; background: var(--destaque); color: #fff; font-weight: 600; text-decoration: none; }
+    .botao--secundario { background: transparent; color: var(--destaque); }
+    .botao:focus-visible { outline: 3px solid var(--destaque); outline-offset: 4px; }
     .aviso { display: inline-block; margin-top: 18px; font-size: .85rem; color: var(--suave); background: #ebe9e3; border-radius: 999px; padding: 6px 14px; }
     .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin: 36px 0 56px; }
     .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .15s ease, box-shadow .15s ease; }
@@ -38,12 +43,17 @@
 </head>
 <body>
   <header>
-    <h1>Sites, vídeo e automação</h1>
-    <p class="lead">Demonstrações de páginas para negócios locais, edição de vídeo e organização de pedidos. Código, fontes e instruções acompanham cada projeto.</p>
+    <h1>Fabio Rabelo</h1>
+    <p class="especialidades">Sites para negócio local · Painéis em Power BI</p>
+    <p class="lead">Crio sites para apresentar seu negócio no celular e painéis em Power BI para acompanhar indicadores e comparar cenários.</p>
+    <nav class="atalhos" aria-label="Portfólio por especialidade">
+      <a class="botao" href="#sites">Ver sites</a>
+      <a class="botao botao--secundario" href="https://github.com/fabiorabeloj/portfolio-power-bi">Ver painéis Power BI</a>
+    </nav>
     <span class="aviso">Conceitos fictícios · imagens de IA identificadas · sem operações em contas reais</span>
   </header>
 
-  <main>
+  <main id="sites">
     <a class="cartao premium" href="examples/premium/site/">
       <img src="examples/premium/capturas/inicio-1440.jpg" alt="Página inicial da pousada fictícia Alto Lume, caso de site premium" width="1440" height="1000">
       <div class="corpo">
