@@ -14,10 +14,10 @@
     "capturas/suites_-390.jpg": "646ae2dfd2bfbf7ffd64ede9eaa701499715187572d6f14ce52f1085a0db3250",
     "DIREITOS.md": "d974611c2b489f5cee91bc14ece963f9fc4878e28e54dac2f3cf677f61851892",
     "empacotar.py": "b681ca9cfffb636f90791c1464a3179da979dc7607aeb674cfe2c3da2389ca6c",
-    "FICHA.md": "0d61a14510074978fb757dca4919854e63f123b1444a905b0284054729a29b5d",
+    "FICHA.md": "69d7b1c5165344f87d1c49ce54b713ecf063e0b2a1566c4b6282ad1f4d261a25",
     "licencas/FONTES.md": "638c4e5051c5d2201a2d53c7960575235be981d37f358f92a548f2536d34a245",
     "licencas/OFL-1.1.txt": "74ba2e8a3e010fa81dc24958b23ad2dc885638b0b2da37ae4a2299e76b6b69f7",
-    "README.md": "1f96fea7f4588153dbd576f1717ad8c3ab2ea590aa96634131dbd92ae3ab4297",
+    "README.md": "921030c05da7855c3c8410a49d8827b59a407c34c6ed250d452737daf930bfe2",
     "site/404.html": "26bf08a57aedf41172196bbd8185ef24c705487ef2fd149a3a7249ebe8360efe",
     "site/_headers": "57b21a8f4952168a31817e4cb8f51cf9e012cbf5dc307556bb08f491b3ec1d9d",
     "site/acessibilidade/index.html": "a907de44ebfc5ab1e89aa790fdb5ad88e68b324bd83fc28b3ac7ea116cbf70aa",
@@ -98,6 +98,10 @@
     "site/suites/lavanda/index.html": "aa7d93714685ad978b1ed6627dd46eec2583627cfaaf1dd8d408d9161f425dfb",
     "site/suites/mirante/index.html": "6adfdfd973091cd8eea27ca1be82d1b6bc54db4322aa2dd2b0ce5f8652b68210",
     "site/suites/neblina/index.html": "4accf468c6cdd89d55bc2ca000cab01d157cbf30a68c0550c7c14e061dded18e",
-    "site/termos-de-reserva/index.html": "cc212ae09c05de42b38f5f44ff1035367abd8c37c54c1cf4b8cee434f5ea0198"
+    "site/termos-de-reserva/index.html": "cc212ae09c05de42b38f5f44ff1035367abd8c37c54c1cf4b8cee434f5ea0198",
+    "testes/homologar.py": "dec9b3145d0213b01a888f4b78c441c9eacd9962afb1c67a3af7dc02cc19cd91",
+    "testes/R01.png": "cdf791593ab6b70ff507fc3de083e8a8142a4459558e4ca60123fcb7dc43eddc",
+    "testes/R06.png": "49d1f5fb334aa56d1e4dd3cf6969a08e7d7906613322c15bb6551368e5387e20",
+    "testes/resultado.json": "14213d8baf57f8980265a73bb174bce927a8107ff78e0a7381de594ede4740cd"
   }
 }

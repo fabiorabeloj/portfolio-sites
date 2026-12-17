@@ -6,7 +6,7 @@ Crio sites para apresentar seu negócio no celular e painéis em Power BI para a
 
 ## Alto Lume · caso de site premium
 
-[Explorar o site](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/) · [Ficha e limites](examples/premium/FICHA.md)
+[Explorar o site](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/) · [Homologação do simulador](examples/premium/FICHA.md)
 
 Conceito de pousada com **25 páginas**, entradas em português, inglês e espanhol e simuladores localizados. Inclui três acomodações, experiências, seis guias em português, perguntas, contato, temas e galerias. As prévias de contato e da estadia ficam na própria página. Reserva confirmada, pagamento, disponibilidade real e administração não estão integrados.
 
@@ -30,7 +30,7 @@ O [portfólio Power BI](https://github.com/fabiorabeloj/portfolio-power-bi) reú
 | Projeto | Abrir | Código e documentação |
 |---|---|---|
 | Chapa Quente: motion design de 18 s sobre duas imagens de IA, com áudio original | [MP4](examples/video/chapa-quente-18s.mp4) · [quadros](examples/video/contato-quadros.jpg) | [Fontes, dependências e direitos](examples/video/README.md) |
-| Pedidos em ordem: validar, normalizar e deduplicar CSV fictício | [Relatório interativo](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html) | [Código, fixture, 14 testes e reprodução](examples/automation/README.md) |
+| Pedidos em ordem: conferir e limpar uma planilha de pedidos fictícios | [Relatório interativo](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html) | [Código, fixture, 14 testes e reprodução](examples/automation/README.md) |
 
 O vídeo é composição sobre imagens estáticas, com aviso de demonstração persistente. Não representa filmagem, campanha ou resultado comercial. A automação divide 12 linhas fictícias em quatro pedidos prontos, três duplicatas e cinco linhas para revisão. Não há envio, ERP, agenda ou conta real.
 

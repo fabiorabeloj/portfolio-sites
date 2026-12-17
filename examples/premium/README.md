@@ -1,6 +1,8 @@
-# Alto Lume · caso de site premium da Facility
+# Alto Lume · site de uma pousada fictícia
 
-Pousada fictícia apresentada em 25 páginas HTML, com entradas em português, inglês e espanhol. O caso reaproveita a base Alto Lume v2 do serviço Site de experiência, de referência comercial R$ 8.000. O material demonstra escopo e implementação do site por meio de um conceito próprio.
+Pousada fictícia apresentada em 25 páginas HTML, com entradas em português, inglês e espanhol. O projeto mostra navegação, conteúdo em três idiomas e um simulador de estadia.
+
+**[Abrir o site](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/)** · **[Ver a homologação do simulador](FICHA.md)**
 
 ## Explorar
 
@@ -27,7 +29,7 @@ As cenas, valores, políticas da pousada e regras de estadia são fictícios. O 
 
 ## Estrutura e reprodução
 
-O HTML, CSS e JavaScript de `site/` são os fontes editáveis desta cópia estática e podem ser servidos diretamente. `capturas/` contém provas visuais selecionadas da mesma versão. `FICHA.md` registra o escopo do ensaio e suas limitações.
+O HTML, CSS e JavaScript de `site/` são os fontes editáveis desta cópia estática e podem ser servidos diretamente. `capturas/` contém provas visuais selecionadas da mesma versão. `FICHA.md` traz os casos de teste do simulador e `testes/` guarda o roteiro e os resultados.
 
 Para gerar um pacote e o manifesto SHA-256 com a biblioteca padrão do Python, use uma saída nova fora desta pasta.
 

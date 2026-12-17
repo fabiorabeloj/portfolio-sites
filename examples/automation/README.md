@@ -1,11 +1,14 @@
 # Pedidos em ordem
 
-Demonstração de automação local para organizar uma planilha de pedidos.
-**Dados inteiramente fictícios. Nenhum pedido ou contato é enviado.**
+Uma planilha com 12 pedidos chega com repetições e erros. O programa separa o que está pronto, o que é duplicata e o que uma pessoa precisa revisar.
 
-![Resultado da automação](capturas/after-1440.png)
+**[Abrir o relatório no navegador](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html)** · [Código](automatizar.py) · [14 testes](tests/test_automatizar.py)
 
-O exemplo recebe 12 linhas e entrega:
+[![Relatório com 12 linhas recebidas, 4 pedidos prontos, 3 duplicatas e 5 linhas para revisar](capturas/after-1440.png)](https://fabiorabeloj.github.io/portfolio-sites/examples/automation/demo/resultado/relatorio.html)
+
+Dados fictícios. Nenhum pedido ou contato é enviado.
+
+## O que sai das 12 linhas
 
 | Destino | Quantidade | Evidência |
 |---|---:|---|

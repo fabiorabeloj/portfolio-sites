@@ -1,47 +1,54 @@
-# Ficha do caso premium Alto Lume
+<a id="funções-e-limites"></a>
 
-Versão de portfólio preparada e conferida em 16/11/2026. Pousada fictícia do acervo da Facility. Referência comercial do serviço Site de experiência de R$ 8.000. O caso apresenta a profundidade de um projeto premium por meio de páginas e interações utilizáveis.
+# Homologação do simulador de reservas
 
-## Escopo incluído
+O simulador calcula a estadia em uma pousada fictícia, a Alto Lume. Testei se ele segue as regras escritas no próprio site.
 
-25 páginas HTML. Português é o idioma do conteúdo principal, incluindo seis guias. Inglês e espanhol têm páginas de entrada próprias e simuladores localizados. A composição mantém três categorias de acomodação, experiências, perguntas, contato e políticas de exemplo.
+**Resultado em 17/12/2026: 10 casos, 60 execuções, 60 aprovadas.** Cada caso rodou em português, inglês e espanhol, em computador (1440 px) e celular (390 px).
 
-HTML, CSS, JavaScript, imagens WebP/JPEG, ícones e seis arquivos de fontes acompanham o pacote. Os caminhos relativos permitem a navegação também em subpasta. As fontes tipográficas são locais e têm seus avisos OFL incluídos. As imagens são geradas por IA e recebem identificação visível no banner.
+[Abrir o simulador](https://fabiorabeloj.github.io/portfolio-sites/examples/premium/site/reservar/) · [Roteiro automatizado](testes/homologar.py) · [Resultado de cada execução](testes/resultado.json)
 
-## Funções e limites
+## Casos de teste
 
-| Função | Resultado comprovado | Condição para operação de uma pousada real |
-|---|---|---|
-| Navegação | 25 páginas acessadas em 1440 e 390 px, total de 50 visitas verificadas. Links locais, idiomas, menu móvel e tema persistente percorridos. | Conteúdo e canais aprovados pelo estabelecimento. Hospedagem e domínio são configurados pelo integrador no destino autorizado. |
-| Apresentação visual | Cenas selecionáveis por abas/teclado, pausa das fotos, acomodações e galeria com imagem ampliada. Capturas em computador e celular. | Mídia e identidade do cliente, com direitos de uso confirmados. |
-| Simulador de estadia | Cálculo local de valor, limite de hóspedes, mínimo de duas noites em sábado e desconto ilustrativo para cinco noites. Casos exercitados em PT, EN e ES, nas duas larguras. | Regras, tarifas e calendário atualizados. Consulta de disponibilidade e gestão de inventário exigem integração própria. |
-| Mensagem da estadia | A ação abre uma prévia local com categoria, datas, hóspedes e total. | Canal de atendimento definido, recebimento verificado e confirmação por responsável ou sistema apropriado. |
-| Contato | Campos de exemplo geram uma prévia local da mensagem. O visitante pode conferir o texto na página. | Encaminhamento real, tratamento dos dados e atendimento precisam de configuração e teste específicos. |
-| Conteúdo editorial | Seis guias, perguntas, informações de acomodação e políticas fictícias, com navegação local. | Revisão dos fatos, regras comerciais e textos legais pelo responsável pelo negócio. |
+| Caso | Regra | Entrada | Esperado | Obtido | Situação |
+|---|---|---|---|---|---|
+| R01 | Noite de sábado pede duas noites | Neblina, 06 a 07/03/2027 | Recusar | Recusou e explicou o mínimo | ✅ |
+| R02 | Duas noites com sábado são aceitas | Neblina, 05 a 07/03/2027 | R$ 1.780 | R$ 1.780 | ✅ |
+| R03 | Uma noite em dia comum é aceita | Neblina, 09 a 10/03/2027 | R$ 890 | R$ 890 | ✅ |
+| R04 | Véspera de feriado pede duas noites | Neblina, 20 a 21/04/2027 | Recusar | Recusou e explicou o mínimo | ✅ |
+| R05 | Quatro noites não têm desconto | Neblina, 08 a 12/03/2027 | R$ 3.560 | R$ 3.560 | ✅ |
+| R06 | Cinco noites têm 10% de desconto | Neblina, 08 a 13/03/2027 | R$ 4.005 | R$ 4.005 | ✅ |
+| R07 | Feriado cancela o desconto | Neblina, 19 a 24/04/2027 | R$ 4.450 | R$ 4.450 | ✅ |
+| R08 | A saída vem depois da chegada | Neblina, 09 a 09/03/2027 | Recusar | Recusou e pediu outra data | ✅ |
+| R09 | A chegada não fica no passado | Neblina, 10 a 14/12/2026 | Recusar | Recusou e avisou sobre a data | ✅ |
+| R10 | Quatro pessoas só cabem no Mirante | Mirante, 05 a 07/03/2027 | R$ 2.980 e outras suítes bloqueadas | R$ 2.980 e outras suítes bloqueadas | ✅ |
 
-As oito sequências de interação incluem os simuladores nos três idiomas em desktop/celular e os percursos de galeria, abas, teclado, pausa, tema, menu e contato. Os valores dos testes foram R$ 1.780 para duas noites na Neblina, R$ 2.980 para quatro pessoas no Mirante e R$ 4.005 para cinco noites na Neblina com o desconto do conceito. Uma noite de sábado foi recusada pelo simulador.
+| R01 · sábado recusado | R06 · desconto aplicado |
+|---|---|
+| <img src="testes/R01.png" width="380" alt="Simulador recusa a noite de 6 para 7 de março de 2027 e informa o mínimo de duas noites"> | <img src="testes/R06.png" width="380" alt="Simulador mostra cinco noites na Suíte Neblina por R$ 4.005, com 10% de desconto"> |
 
-## Verificações desta versão
+## Observações para melhoria
 
-- 1.931 referências locais conferidas, incluindo arquivos e âncoras.
-- 50 visitas de página, oito sequências de interação e 28 URLs locais exercitadas.
-- Zero erros JavaScript, respostas HTTP de falha, tentativas de acesso externo ou pop-ups no percurso.
-- HTML validado nas 25 páginas. A análise automatizada de acessibilidade nas páginas principais e formulários passou nos critérios testados. A avaliação cobre o ensaio executado.
-- Scanner de segredos sem achados no pacote e revisão específica de contatos, identificadores escolares e caminhos pessoais.
-- Export estático reproduzido com os mesmos bytes nos 81 arquivos do site. Origem preservada por hashes.
+Nenhuma regra falhou. Dois textos podem confundir o hóspede e continuam abertos:
 
-O teste bloqueou requisições externas. A navegação principal, imagens, fontes e simuladores operaram a partir do servidor local. As referências editoriais externas são opcionais. Reservas confirmadas, pagamentos, painel administrativo e atendimento são etapas de outro escopo.
+1. **No R01, a tela pede "Escolha a chegada e a saída" com as datas já escolhidas.** O motivo certo aparece logo abaixo, em vermelho. Sugestão: trocar o primeiro texto por "Datas não disponíveis para uma noite".
+2. **No R07, o desconto some sem aviso.** Quem reserva cinco noites com feriado não sabe por que pagou o valor cheio. Sugestão: informar que feriado não tem desconto.
 
-## Ajustes feitos na cópia
+## Como repetir
 
-Os contatos do exemplo foram neutralizados e as mensagens passaram a ficar na prévia local. O aviso de conceito foi localizado em inglês/espanhol. Os rótulos e as instruções dos formulários passaram a descrever essa prévia. O GIF incompleto que servia de espera da galeria foi substituído por um GIF válido. As cenas com mãos e caminhantes deram lugar a imagens existentes de ambientes e paisagens.
+```sh
+pip install playwright
+python testes/homologar.py
+```
 
-## Capturas para conferir
+Execute na pasta `examples/premium`, com Python 3.10 ou superior. O roteiro usa o Microsoft Edge instalado. Para usar o Chrome, acrescente `--canal chrome`. O relógio da página fica em 17/12/2026, para o resultado não mudar com o dia.
 
-- `capturas/inicio-1440.jpg` e `capturas/inicio-390.jpg`.
-- `capturas/suites_-1440.jpg` e `capturas/suites_-390.jpg`.
-- `capturas/en_-1440.jpg` e `capturas/es_-390.jpg`.
-- `capturas/galeria-1440.jpg` e `capturas/galeria-390.jpg`.
-- `capturas/simulador-previa-1440.jpg` e `capturas/simulador-previa-390.jpg`.
+Para conferir se o roteiro acusa erros, alterei duas regras em uma cópia: o mínimo de sábado e o início do desconto. Ele reprovou 18 das 60 execuções, nos casos R01, R05 e R07. Depois restaurei o código.
 
-`manifesto.json` relaciona os hashes dos arquivos que formam a versão empacotada. A integração GitHub e a inclusão no portfólio são realizadas pelos respectivos responsáveis, a partir desse conjunto revisado.
+## O que ficou fora
+
+- O simulador calcula valores no navegador. Não consulta vagas, não cobra e não confirma reserva.
+- Os testes cobrem o cálculo e as recusas. Não medem carga, segurança ou uso por pessoas reais.
+- A pousada, os preços e as regras são fictícios. As imagens foram geradas por IA e o site avisa isso no topo.
+
+Projeto pessoal desenvolvido com apoio de IA. O [README](README.md) descreve o site completo, com 25 páginas.

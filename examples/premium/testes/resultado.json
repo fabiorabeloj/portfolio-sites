@@ -1,0 +1,552 @@
+{
+ "resumo": {
+  "data_simulada": "2026-12-17T12:00:00-03:00",
+  "casos": 10,
+  "execucoes": 60,
+  "passaram": 60,
+  "falharam": 0,
+  "erros_javascript": []
+ },
+ "execucoes": [
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Estadia com noite de sábado, feriado ou véspera de feriado tem mínimo de duas noites.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 1780,
+   "obtido": "R$ 1.780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 890,
+   "obtido": "R$ 890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Estadia com noite de sábado, feriado ou véspera de feriado tem mínimo de duas noites.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 3560,
+   "obtido": "R$ 3.560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 4005,
+   "obtido": "R$ 4.005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 4450,
+   "obtido": "R$ 4.450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": "erroDatas",
+   "obtido": "A saída precisa ser depois da chegada.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": "erroPassado",
+   "obtido": "A chegada não pode ser antes de hoje.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "PT",
+   "tela": "computador",
+   "esperado": 2980,
+   "obtido": "R$ 2.980",
+   "passou": true
+  },
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Stays that include a Saturday, a holiday or the night before a holiday need at least two nights.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 1780,
+   "obtido": "R$1,780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 890,
+   "obtido": "R$890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Stays that include a Saturday, a holiday or the night before a holiday need at least two nights.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 3560,
+   "obtido": "R$3,560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 4005,
+   "obtido": "R$4,005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 4450,
+   "obtido": "R$4,450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": "erroDatas",
+   "obtido": "Check-out must be after check-in.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": "erroPassado",
+   "obtido": "Check-in can't be before today.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "EN",
+   "tela": "computador",
+   "esperado": 2980,
+   "obtido": "R$2,980",
+   "passou": true
+  },
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Las estadías con noche de sábado, feriado o víspera de feriado son de dos noches como mínimo.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 1780,
+   "obtido": "BRL 1.780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 890,
+   "obtido": "BRL 890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": "erroMinimo",
+   "obtido": "Las estadías con noche de sábado, feriado o víspera de feriado son de dos noches como mínimo.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 3560,
+   "obtido": "BRL 3.560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 4005,
+   "obtido": "BRL 4.005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 4450,
+   "obtido": "BRL 4.450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": "erroDatas",
+   "obtido": "La salida debe ser después de la llegada.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": "erroPassado",
+   "obtido": "La llegada no puede ser antes de hoy.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "ES",
+   "tela": "computador",
+   "esperado": 2980,
+   "obtido": "BRL 2.980",
+   "passou": true
+  },
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Estadia com noite de sábado, feriado ou véspera de feriado tem mínimo de duas noites.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 1780,
+   "obtido": "R$ 1.780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 890,
+   "obtido": "R$ 890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Estadia com noite de sábado, feriado ou véspera de feriado tem mínimo de duas noites.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 3560,
+   "obtido": "R$ 3.560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 4005,
+   "obtido": "R$ 4.005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 4450,
+   "obtido": "R$ 4.450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": "erroDatas",
+   "obtido": "A saída precisa ser depois da chegada.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": "erroPassado",
+   "obtido": "A chegada não pode ser antes de hoje.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "PT",
+   "tela": "celular",
+   "esperado": 2980,
+   "obtido": "R$ 2.980",
+   "passou": true
+  },
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Stays that include a Saturday, a holiday or the night before a holiday need at least two nights.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 1780,
+   "obtido": "R$1,780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 890,
+   "obtido": "R$890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Stays that include a Saturday, a holiday or the night before a holiday need at least two nights.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 3560,
+   "obtido": "R$3,560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 4005,
+   "obtido": "R$4,005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 4450,
+   "obtido": "R$4,450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": "erroDatas",
+   "obtido": "Check-out must be after check-in.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": "erroPassado",
+   "obtido": "Check-in can't be before today.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "EN",
+   "tela": "celular",
+   "esperado": 2980,
+   "obtido": "R$2,980",
+   "passou": true
+  },
+  {
+   "caso": "R01",
+   "regra": "Uma noite de sábado é recusada",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Las estadías con noche de sábado, feriado o víspera de feriado son de dos noches como mínimo.",
+   "passou": true
+  },
+  {
+   "caso": "R02",
+   "regra": "Duas noites com sábado são aceitas",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 1780,
+   "obtido": "BRL 1.780",
+   "passou": true
+  },
+  {
+   "caso": "R03",
+   "regra": "Uma noite em dia comum é aceita",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 890,
+   "obtido": "BRL 890",
+   "passou": true
+  },
+  {
+   "caso": "R04",
+   "regra": "Uma noite em véspera de feriado é recusada",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": "erroMinimo",
+   "obtido": "Las estadías con noche de sábado, feriado o víspera de feriado son de dos noches como mínimo.",
+   "passou": true
+  },
+  {
+   "caso": "R05",
+   "regra": "Quatro noites não têm desconto",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 3560,
+   "obtido": "BRL 3.560",
+   "passou": true
+  },
+  {
+   "caso": "R06",
+   "regra": "Cinco noites têm 10% de desconto",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 4005,
+   "obtido": "BRL 4.005",
+   "passou": true
+  },
+  {
+   "caso": "R07",
+   "regra": "Cinco noites com feriado não têm desconto",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 4450,
+   "obtido": "BRL 4.450",
+   "passou": true
+  },
+  {
+   "caso": "R08",
+   "regra": "Saída no mesmo dia da chegada é recusada",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": "erroDatas",
+   "obtido": "La salida debe ser después de la llegada.",
+   "passou": true
+  },
+  {
+   "caso": "R09",
+   "regra": "Chegada no passado é recusada",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": "erroPassado",
+   "obtido": "La llegada no puede ser antes de hoy.",
+   "passou": true
+  },
+  {
+   "caso": "R10",
+   "regra": "Quatro pessoas só cabem na Casa do Mirante",
+   "idioma": "ES",
+   "tela": "celular",
+   "esperado": 2980,
+   "obtido": "BRL 2.980",
+   "passou": true
+  }
+ ]
+}
